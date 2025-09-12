@@ -1,0 +1,200 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(160deg, #3a0ca3, #7209b7, #f72585);
+  color: white;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-ayuda {
+  background: transparent;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.2rem;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.logo-container {
+  position: absolute;
+  top: 20%;       /* ajusta con % */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.logo-img {
+  width: 225px;   /* ajusta el tamaño */
+  height: auto;
+}
+
+/* Cuadro morado sobre la N */
+.logo-cuadro {
+  position: absolute;
+  left: -12px; /* mueve horizontal */
+  top: -10px;  /* mueve vertical */
+  width: 15px;
+  height: 15px;
+  background-color: #7209b7;
+  border-radius: 3px;
+}
+
+
+/* Clave dinámica a la derecha */
+.clave-dinamica {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.clave-dinamica i {
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+
+
+
+
+
+
+
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Contenedor del número con prefijo */
+.numero-container {
+  display: flex;
+  width: 80%;
+  max-width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.prefijo {
+    background: #b4b3b3;
+  padding: 10px 15px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #ccc;
+  color:black
+}
+
+.input-telefono {
+    background: #b4b3b3;
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Botones alineados */
+.botones-container {
+  display: flex;
+  width: 80%;
+  max-width: 320px;
+  gap: 10px; /* espacio entre botones */
+}
+
+.btn-entrar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 0;
+  background: #f72585;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+  background: #b5179e;
+}
+
+.btn-peso {
+  width: 60px;
+  border: none;
+  border-radius: 0;
+  background: #7209b7;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 1001;
+}
+
+.btn-peso:hover {
+  background: #560bad;
+}
+
+/* Overlay oscuro */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 1000;
+}
+
+.overlay.mostrar {
+  display: block;
+}
+
+/* Opciones hacia arriba */
+.opciones {
+  position: absolute;
+  bottom: 70px; /* se abre hacia arriba desde el botón */
+  width: 80%;
+  max-width: 320px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1002;
+}
+
+.opciones.mostrar {
+  display: flex;
+}
+
+.btn-secundario {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 0;
+  background: white;
+  color: #7209b7;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-secundario:hover {
+  background: #f1f1f1;
+}

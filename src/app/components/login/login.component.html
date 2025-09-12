@@ -1,0 +1,51 @@
+<div class="login-container">
+  <!-- Encabezado -->
+  <header class="header">
+    <!-- Botón ayuda -->
+    <button class="btn-ayuda">?</button>
+
+    <!-- Logo Nequi -->
+    <div class="logo-container">
+  <img src="https://cdn.prod.website-files.com/6317a229ebf7723658463b4b/663a6b0d43303ddf38035997_logo-nequi.svg" 
+       alt="Logo Nequi"
+       class="logo-img">
+</div>
+    <!-- Clave dinámica -->
+    <div class="clave-dinamica">
+      <span>Clave dinámica</span>
+      <i class="bi bi-clipboard"></i>
+    </div>
+  </header>
+
+<div class="main">
+  <div class="numero-container">
+    <div class="prefijo">+57</div>
+    <input 
+      type="text" 
+      class="input-telefono" 
+      placeholder="Número de teléfono"
+      [(ngModel)]="numeroTelefono"
+      (ngModelChange)="formatearNumero()"
+    />
+  </div>
+
+  <!-- Botones -->
+  <div class="botones-container">
+    <button class="btn-entrar">Entrar</button>
+    <button class="btn-peso" (click)="toggleOpciones()">
+      {{ mostrarOpciones ? 'X' : '$' }}
+    </button>
+  </div>
+
+  <!-- Opciones que se despliegan hacia arriba -->
+  <div class="opciones" [ngClass]="{ 'mostrar': mostrarOpciones }">
+    <button class="btn-secundario">Pagar en datáfono</button>
+    <button class="btn-secundario">Comprobar un pago</button>
+    <button class="btn-secundario">Usar QR</button>
+  </div>
+</div>
+
+<!-- Fondo oscuro -->
+<div class="overlay" [ngClass]="{ 'mostrar': mostrarOpciones }" (click)="toggleOpciones()"></div>
+
+
